@@ -10,7 +10,7 @@ forge test --match-contract GasTest1 --gas-report -vvv
 
 ​	1.2  gas分析
 
- ![img](./image/image1.png.png) 
+ ![img](./image/image1.png) 
 
 
 
@@ -26,7 +26,7 @@ forge test --match-contract GasTest2 --gas-report -vvv
 
 ​	2.2 gas分析
 
- ![img](./image/image2.png.png) 
+ ![img](./image/image2.png) 
 
 
 
@@ -40,7 +40,7 @@ forge test --match-contract GasTest2 --gas-report -vvv
 forge test --match-contract GasTest3 --gas-report -vvv
 ```
 
-![img](./image/image3.png.png)
+![img](./image/image3.png)
 
 3.2 gas分析
 
